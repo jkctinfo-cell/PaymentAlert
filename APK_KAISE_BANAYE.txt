@@ -1,0 +1,20 @@
+APK banane ke steps (PC par, Android Studio ki zaroorat nahi)
+
+1. github.com par free account banao (ya login karo).
+2. Upar "+" > New repository > naam: PaymentAlert > Create repository.
+3. "uploading an existing file" par click karo.
+4. Is ZIP ko extract karo. PaymentAlert folder ke ANDAR ki saari files aur folders
+   (app, .github, build.gradle.kts, settings.gradle.kts, gradle.properties) drag karke daalo.
+   Dhyan: ".github" folder hidden hota hai. Dikhe nahi to File Explorer > View > Hidden items ON karo.
+5. "Commit changes" dabao.
+6. Upar "Actions" tab kholo. "Build APK" chalega (3-6 minute). Green tick ka wait karo.
+7. Us run par click karo > neeche "Artifacts" mein PaymentAlert-APK download karo (zip hoga).
+8. Zip extract karo > app-debug.apk ko WhatsApp/Telegram/USB se phone mein bhejo.
+9. Phone mein APK kholo > "Install unknown apps" allow karo > Install.
+
+Install ke baad phone setup:
+- App kholo > "1. Notification Access ON karo". Android 13+ par pehle:
+  Settings > Apps > Payment Alert > upar teen dots > "Allow restricted settings".
+- "2. SMS Permission do"
+- "3. Battery Optimization band karo" (Payment Alert ko Don't optimize karo)
+- "4. Test Awaaz" dabao.
